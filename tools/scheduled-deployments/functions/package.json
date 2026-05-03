@@ -13,9 +13,9 @@
     "async": "^2.5.0",
     "cron-parser": "^2.4.1",
     "describe": "^1.2.0",
-    "googleapis": "^20.1.0",
+    "googleapis": "^171.4.0",
     "js-base64": "^2.1.9",
-    "uuid": "^3.1.0",
+    "uuid": "^14.0.0",
     "yamljs": "^0.3.0"
   },
   "devDependencies": {
